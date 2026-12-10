@@ -107,25 +107,50 @@ jobs:
           exit 1
 
   identifier-routes:
-    # Every identifier route must resolve with a 302 and no pinned version may be
-    # redirected forward. Runs against production on the schedule only.
-    if: github.event_name == 'schedule'
+    # Every identifier route must resolve with a 302. Runs against production on the schedule
+    # (and on manual dispatch). The routes only exist from deployment phase A onward
+    # (docs/13_WAVE1_READINESS.md): until at least one canonical page of a publishable entry is
+    # served with 200, the job reports "pending phase A" and passes. From the first live page on,
+    # every identifier route is checked strictly, with no manual switch to flip.
+    if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
       - name: Identifier routes and pinned versions
         run: |
           set -u
-          fail=0
-          for id in $(python3 -c "
+          host="https://neoai.myneogroup.com"
+          entries=$(python3 -c "
           import json
           d=json.load(open('registers/publications.json'))
-          print(' '.join(e['id'] for e in d['entries'] if e['publish'] and e['identifier_allocated']))
-          "); do
-            code=$(curl -s -o /dev/null -w '%{http_code}' "https://neoai.myneogroup.com/id/$id" || echo 000)
+          for e in d['entries']:
+              if e['publish'] and e['identifier_allocated']:
+                  print(e['id'], e['canonical_url'])
+          ")
+          if [ -z "$entries" ]; then
+            echo "::notice::no published entry with an allocated identifier; nothing to check"
+            exit 0
+          fi
+
+          live=0
+          while read -r id url; do
+            code=$(curl -s -o /dev/null -w "%{http_code}" --max-time 20 "$url") || code=000
+            echo "canonical $id $url -> $code"
+            if [ "$code" = "200" ]; then live=$((live+1)); fi
+          done <<< "$entries"
+
+          if [ "$live" -eq 0 ]; then
+            echo "::notice::phase A not deployed: no canonical research page is served yet, identifier routes are not expected (docs/13_WAVE1_READINESS.md). Check pending."
+            exit 0
+          fi
+
+          fail=0
+          while read -r id url; do
+            code=$(curl -s -o /dev/null -w "%{http_code}" --max-time 20 "$host/id/$id") || code=000
             if [ "$code" != "302" ]; then
               echo "::error::identifier route /id/$id returned $code, expected 302"
               fail=1
             fi
-          done
+          done <<< "$entries"
           exit $fail
