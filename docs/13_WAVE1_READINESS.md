@@ -52,4 +52,4 @@ can do. Source of the items: `09_PRE_CREATION_CHECKLIST.md`.
 ## 5. What this page does not claim
 
 No date is promised: gates B and C depend on people. The live site's `/research/` currently redirects to GitHub and
-`/id/<PUBID>` answers 404; the weekly identifier-route check stays red until phase A.
+`/id/<PUBID>` answers 404. The weekly identifier-route check (`link-check.yml`) reports "pending phase A" and passes while no canonical research page is served, and checks every `/id/<PUBID>` route strictly from the first live page on (fixed 2026-12-10: it was red every week since 2026-11-16 for this expected state).
