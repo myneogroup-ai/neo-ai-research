@@ -123,7 +123,7 @@ machine legibility, and nothing more.
 
 ## Two risks specific to this corpus
 
-**The corpus is smaller than the register.** Six publications against nineteen registered
+**The corpus is smaller than the register.** Six publications against twenty registered
 identifiers. Indexes render what exists, the roadmap names what is registered with no
 dates, and no page presents a publication count as an achievement.
 
