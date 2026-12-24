@@ -28,7 +28,7 @@ https://neoai.myneogroup.com/research/{category_slug}/{slug}/
 | `/research/technical-notes/<slug>/` | A technical note | self | as above | publications |
 | `/research/methodology/` | Claim classes, evidence tiers, how to cite, review process | self | `index, follow` | indexes |
 | `/research/capability-register/` | The ledger, from the register | self | `index, follow` | capability |
-| `/research/capability-register/<key>/` | One page per capability, 24 | self | `index, follow` | capability |
+| `/research/capability-register/<key>/` | One page per capability, 51 | self | `index, follow` | capability |
 | `/research/glossary/` | The term set | self | `index, follow` | glossary |
 | `/research/glossary/<term>/` | One page per defined term | self | `index, follow` | glossary |
 | `/research/authors/`, `/research/authors/mickael-mosse/` | Author index and page | self | `index, follow` | indexes |
