@@ -1,0 +1,77 @@
+{
+ "file": "scripts/gen_seo.py",
+ "overview": {
+  "text": "Writes the files that help search engines and assistants: sitemaps, feeds, `llms.txt` and the public register.",
+  "code": "5bc64f291a97f1ad"
+ },
+ "symbols": {
+  "CORPUS_DATE": {
+   "text": "The date written in every file. It is set by hand.",
+   "code": "58bd8c290e5ec3b4"
+  },
+  "FOUNDER_ROUTES": {
+   "text": "The addresses of the founder's site, by group.",
+   "code": "b8a98eaf2fbf76c2"
+  },
+  "LLMS_INTRO": {
+   "text": "The introduction of `llms.txt`.",
+   "code": "39ccd4bdbd78139f"
+  },
+  "M": {
+   "text": "The address of the founder's site.",
+   "code": "8ce6cac708642e72"
+  },
+  "N": {
+   "text": "The address of the research site.",
+   "code": "e6123bc1079a6638"
+  },
+  "PLATFORM_ROUTES": {
+   "text": "The addresses of the platform pages.",
+   "code": "51951b7c60915242"
+  },
+  "REG": {
+   "text": "The folder of the registers.",
+   "code": "0d0348e3d65b1f94"
+  },
+  "ROOT": {
+   "text": "The root of the repository.",
+   "code": "9da2433112dadbef"
+  },
+  "STATIC": {
+   "text": "The folder of the generated files.",
+   "code": "6ce09ca5523ef599"
+  },
+  "TOPIC_HUBS": {
+   "text": "The addresses of the topic pages.",
+   "code": "86ad7eed10ee7c64"
+  },
+  "atom": {
+   "text": "Writes a news feed. It gives the abstract, never the full text.",
+   "code": "81dffeb9d03dc0b8"
+  },
+  "build": {
+   "text": "Makes the content of every file.",
+   "code": "117c7c88b70b3c06"
+  },
+  "load": {
+   "text": "Reads one register.",
+   "code": "e991e77224903b88"
+  },
+  "main": {
+   "text": "Writes the files, or with `--check` lists those that are out of date. It refuses a sitemap with the address of a fixed version.",
+   "code": "c2b21e933dac4500"
+  },
+  "render_llms": {
+   "text": "Writes `llms.txt`: publications, method, register, glossary and limits.",
+   "code": "780b6521804b42f3"
+  },
+  "sitemapindex": {
+   "text": "Writes the list of the sitemaps of a site.",
+   "code": "2aa6e8fb0f9bacb4"
+  },
+  "urlset": {
+   "text": "Writes a sitemap.",
+   "code": "6dc8df127d57a351"
+  }
+ }
+}

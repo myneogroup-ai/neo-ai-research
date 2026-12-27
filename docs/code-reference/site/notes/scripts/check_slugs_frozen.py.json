@@ -1,0 +1,13 @@
+{
+ "file": "scripts/check_slugs_frozen.py",
+ "overview": {
+  "text": "Checks that no published address changed and no published identifier disappeared since a release.",
+  "code": "2351dc8ac857f2c2"
+ },
+ "symbols": {
+  "main": {
+   "text": "Compares the current register with an older one.",
+   "code": "79269257c5e27862"
+  }
+ }
+}

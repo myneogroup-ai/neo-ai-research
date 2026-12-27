@@ -1,0 +1,17 @@
+{
+ "file": ".github/workflows/security-scan.yml",
+ "overview": {
+  "text": "Looks for secrets and for unsafe code.",
+  "code": "2b2872e77f7c8fb6"
+ },
+ "symbols": {
+  "gitleaks": {
+   "text": "Searches for secrets with gitleaks.",
+   "code": "a0829dd9ba9e8d3f"
+  },
+  "semgrep": {
+   "text": "Searches for unsafe code with Semgrep.",
+   "code": "84d30ef49edbc0bb"
+  }
+ }
+}

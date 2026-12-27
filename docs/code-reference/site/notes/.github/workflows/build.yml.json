@@ -1,0 +1,13 @@
+{
+ "file": ".github/workflows/build.yml",
+ "overview": {
+  "text": "Generates the indexes and discovery files and checks the corpus, for each site. The rendering checks only print a message today.",
+  "code": "e91f57a1cca2ed09"
+ },
+ "symbols": {
+  "build": {
+   "text": "Generates the files, runs the conformance check and keeps the result for 14 days.",
+   "code": "a9a35dbfdede917d"
+  }
+ }
+}

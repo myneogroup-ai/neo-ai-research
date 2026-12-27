@@ -1,0 +1,17 @@
+{
+ "file": ".github/workflows/deploy.yml",
+ "overview": {
+  "text": "The deployment steps with their approval. The steps print messages today and send nothing to a server.",
+  "code": "094e59d759f203d4"
+ },
+ "symbols": {
+  "deploy": {
+   "text": "Generates the files, prints the steps of the chosen target and records who started it.",
+   "code": "2778683b86daed27"
+  },
+  "gate": {
+   "text": "Runs the strict conformance check and requires an authorisation reference.",
+   "code": "23ad67a47278f9db"
+  }
+ }
+}

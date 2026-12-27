@@ -1,0 +1,13 @@
+{
+ "file": ".github/workflows/conformance.yml",
+ "overview": {
+  "text": "The checks of every change: conformance, generated files, valid JSON and secrets.",
+  "code": "61244e308582a089"
+ },
+ "symbols": {
+  "conformance": {
+   "text": "Tests the detectors first, then checks the corpus, the generated files and the full history.",
+   "code": "c75343e8c981820f"
+  }
+ }
+}

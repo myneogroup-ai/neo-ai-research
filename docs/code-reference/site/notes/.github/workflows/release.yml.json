@@ -1,0 +1,17 @@
+{
+ "file": ".github/workflows/release.yml",
+ "overview": {
+  "text": "Checks the corpus and publishes a release on GitHub. It deploys nothing.",
+  "code": "ed167e0f11559f5c"
+ },
+ "symbols": {
+  "gate": {
+   "text": "Refuses a release with a deferral, a missing import, an old generated file, no changelog entry or a changed address.",
+   "code": "5bc0246889e81fe0"
+  },
+  "publish": {
+   "text": "Builds the archive with its fingerprint and creates the release.",
+   "code": "336c08864ed09b09"
+  }
+ }
+}

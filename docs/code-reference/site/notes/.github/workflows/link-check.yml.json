@@ -1,0 +1,17 @@
+{
+ "file": ".github/workflows/link-check.yml",
+ "overview": {
+  "text": "Searches for dead links, and checks the permanent identifier addresses once a page is live.",
+  "code": "5996b87cc12761f9"
+ },
+ "symbols": {
+  "identifier-routes": {
+   "text": "Tests that each identifier address redirects. It waits until a first page is live.",
+   "code": "59c08b16b7b063e5"
+  },
+  "links": {
+   "text": "Collects the outside links and tests them. A scheduled run opens an issue, a pull request fails.",
+   "code": "cdb35eb6d9e41faa"
+  }
+ }
+}

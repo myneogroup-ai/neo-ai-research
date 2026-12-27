@@ -1,0 +1,13 @@
+{
+ "file": ".github/workflows/labels.yml",
+ "overview": {
+  "text": "Keeps the labels on GitHub the same as the file.",
+  "code": "632c72d29d83c251"
+ },
+ "symbols": {
+  "sync": {
+   "text": "Creates, changes or removes labels to match the file.",
+   "code": "245b7880d4a32020"
+  }
+ }
+}

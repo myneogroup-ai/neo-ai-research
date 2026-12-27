@@ -1,0 +1,13 @@
+{
+ "file": "scripts/count_claims.py",
+ "overview": {
+  "text": "Counts the claims of each class in a publication.",
+  "code": "8a2bb7e87f9ea0a8"
+ },
+ "symbols": {
+  "count": {
+   "text": "The number of `[E]`, `[A]`, `[D]` and `[O]` marks, without the line that states the counts.",
+   "code": "95095bb5d3e23c3b"
+  }
+ }
+}

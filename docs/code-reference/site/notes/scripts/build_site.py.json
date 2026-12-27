@@ -1,0 +1,77 @@
+{
+ "file": "scripts/build_site.py",
+ "overview": {
+  "text": "Turns the publications into web pages, as a private preview or as the final site.",
+  "code": "43d018ed97fe36fe"
+ },
+ "symbols": {
+  "ARCHIVE_CSS": {
+   "text": "An older style file kept in the archive.",
+   "code": "189ea9f69d507313"
+  },
+  "BASE_CSS": {
+   "text": "The style of the pages.",
+   "code": "ca00838dfbe1f5cc"
+  },
+  "CATEGORY_TITLES": {
+   "text": "The title of each kind of publication.",
+   "code": "c26642dc0a36da88"
+  },
+  "CLAIM": {
+   "text": "The meaning of each claim letter.",
+   "code": "ca37baa47fa66a43"
+  },
+  "HOST": {
+   "text": "The address of the research site.",
+   "code": "57ae565c8d4197eb"
+  },
+  "ROOT": {
+   "text": "The root of the repository.",
+   "code": "226d00b722687de2"
+  },
+  "SITE_PAGES": {
+   "text": "The two extra pages, with their source, address and title.",
+   "code": "e68fd0bcceadd2b0"
+  },
+  "build": {
+   "text": "Empties the output folder and writes every page, plus the identifier redirects of the final site.",
+   "code": "3134c50486dc5996"
+  },
+  "check": {
+   "text": "Checks that each publication is there, complete and marked correctly, and that no held one is.",
+   "code": "0a13a002932b5cca"
+  },
+  "load_register": {
+   "text": "The publications marked for publishing.",
+   "code": "f9582b6f8bb2d1a1"
+  },
+  "main": {
+   "text": "Builds the site, or with `--check` builds both forms in a temporary folder and checks them.",
+   "code": "670be0484c793782"
+  },
+  "md_to_html": {
+   "text": "Turns a Markdown text into HTML.",
+   "code": "2b02ecd990c404e9"
+  },
+  "page": {
+   "text": "The complete HTML of one page. A preview asks search engines not to index it.",
+   "code": "0261155f709e4d97"
+  },
+  "rewrite_links.repl": {
+   "text": "Turns one site link into a link that works in a local folder.",
+   "code": "e0b2dd342eb27f18"
+  },
+  "strip_front_matter": {
+   "text": "Removes the header block of a text.",
+   "code": "fba268997e9b92d7"
+  },
+  "tag_claims.repl": {
+   "text": "Turns one claim letter into a marked label.",
+   "code": "a059d1e812b66046"
+  },
+  "write": {
+   "text": "Writes one page at its address.",
+   "code": "56b234940e3e89a3"
+  }
+ }
+}

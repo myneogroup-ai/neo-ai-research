@@ -1,0 +1,145 @@
+{
+ "file": "scripts/verify_public.py",
+ "overview": {
+  "text": "The conformance check of the corpus: nothing private, no comparison with another product, the right words, and registers that agree.",
+  "code": "f090ccf1188d4526"
+ },
+ "symbols": {
+  "BAD_ANCHORS": {
+   "text": "Link texts that say nothing, such as \"here\".",
+   "code": "5bc813fe58b01310"
+  },
+  "CANON_HOST": {
+   "text": "The research site.",
+   "code": "8d01473db12efe15"
+  },
+  "CLAIM_PATTERNS": {
+   "text": "The comparisons and measurements that the corpus must not make.",
+   "code": "99dd260de2b3eadf"
+  },
+  "CLASSIFIED_PATTERNS": {
+   "text": "The forms of text that must not appear on a public page.",
+   "code": "6c5446b2a72619aa"
+  },
+  "CONTENT": {
+   "text": "The folder of the texts.",
+   "code": "ca71262d6205a30f"
+  },
+  "DEFERRALS": {
+   "text": "The accepted exceptions.",
+   "code": "133d90f1994c2d11"
+  },
+  "FOUNDER_HOST": {
+   "text": "The founder's site.",
+   "code": "96895b39d436ff26"
+  },
+  "PUBLICATION_DIRS": {
+   "text": "The folders that hold publications.",
+   "code": "fcd1ac7355bc540a"
+  },
+  "REGISTERS": {
+   "text": "The folder of the registers.",
+   "code": "db2a60c91d09bcf0"
+  },
+  "ROOT": {
+   "text": "The root of the repository.",
+   "code": "9da2433112dadbef"
+  },
+  "ROUTE": {
+   "text": "The form of the address of a publication.",
+   "code": "cb625067246a7f95"
+  },
+  "SELF_TEST": {
+   "text": "Examples that each detector must catch or let pass.",
+   "code": "a3a4393d2e0a0b58"
+  },
+  "STYLE_PATTERNS": {
+   "text": "The writing rules: no long dash, British spelling.",
+   "code": "749a389362a6e570"
+  },
+  "WITHHOLDING_HEADING": {
+   "text": "The headings of sections that say what is not published.",
+   "code": "a59e8b209a2c70c0"
+  },
+  "WITHHOLDING_SENTENCE": {
+   "text": "The sentences that say something is not published.",
+   "code": "ab3d95131665548a"
+  },
+  "capability_refs": {
+   "text": "The capability keys named by a text.",
+   "code": "57d3963204d66baa"
+  },
+  "check_classification": {
+   "text": "Searches the texts, the documentation and the data files for forbidden content.",
+   "code": "b557d8f7c2f95c44"
+  },
+  "check_corpus": {
+   "text": "Checks each publication: vocabulary, capability status and claims.",
+   "code": "3c03a35b2d66ce8d"
+  },
+  "check_deferrals_are_live": {
+   "text": "Reports an accepted exception that covers nothing any more.",
+   "code": "3582056875f4f3fa"
+  },
+  "check_registers": {
+   "text": "Checks that the registers agree with each other and with the texts.",
+   "code": "3caac6f5d90b828c"
+  },
+  "check_structure": {
+   "text": "Checks that the expected files are there.",
+   "code": "1b4d435a72f3ecec"
+  },
+  "check_style": {
+   "text": "Checks the writing rules in the texts.",
+   "code": "cb501966db538347"
+  },
+  "deferral_for": {
+   "text": "Finds the exception that covers a problem.",
+   "code": "e186b7d55c0e62be"
+  },
+  "deferred": {
+   "text": "The problems accepted for now.",
+   "code": "f8416d7ff563d7e2"
+  },
+  "findings": {
+   "text": "The problems found.",
+   "code": "d42e7e99b7e7246e"
+  },
+  "in_withholding_section": {
+   "text": "Says whether a line is under such a heading.",
+   "code": "d2ec7c43c614977e"
+  },
+  "is_withholding": {
+   "text": "Says whether a text only names something as not published.",
+   "code": "5b914f478d458447"
+  },
+  "load_deferrals": {
+   "text": "Reads the accepted exceptions.",
+   "code": "23dd6fe1d9743a91"
+  },
+  "main": {
+   "text": "Runs the self-test or every check. With `--strict`, an accepted exception is a failure.",
+   "code": "9e70e66c7ed0a41c"
+  },
+  "matched_deferrals": {
+   "text": "The accepted exceptions that were used.",
+   "code": "5de00293891f49cd"
+  },
+  "read": {
+   "text": "Reads one file.",
+   "code": "e32e0d51537de923"
+  },
+  "report": {
+   "text": "Records a problem, as a finding or as an accepted one.",
+   "code": "6451140266ae6d64"
+  },
+  "self_test": {
+   "text": "Runs the detectors on those examples.",
+   "code": "3cbc7d25341b5a16"
+  },
+  "walk": {
+   "text": "Lists the files of a folder with the given endings.",
+   "code": "7b6a25fbe9a5b8fb"
+  }
+ }
+}

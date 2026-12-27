@@ -1,0 +1,57 @@
+{
+ "file": "scripts/build_indexes.py",
+ "overview": {
+  "text": "Writes the library, category, roadmap, register and glossary pages from the registers.",
+  "code": "0559542c9c986ad7"
+ },
+ "symbols": {
+  "BANNER": {
+   "text": "The line that marks a page as generated.",
+   "code": "bc0e2060da42eae2"
+  },
+  "CATEGORY": {
+   "text": "The three kinds of publication, with their title, code and introduction.",
+   "code": "3619eb505bbef27e"
+  },
+  "OUT": {
+   "text": "The folder of the generated pages.",
+   "code": "3f579c66579b9f85"
+  },
+  "REG": {
+   "text": "The folder of the registers.",
+   "code": "0d0348e3d65b1f94"
+  },
+  "ROOT": {
+   "text": "The root of the repository.",
+   "code": "9da2433112dadbef"
+  },
+  "load": {
+   "text": "Reads one register.",
+   "code": "e991e77224903b88"
+  },
+  "main": {
+   "text": "Writes the pages, or with `--check` lists those that are out of date.",
+   "code": "df6f531cdd062275"
+  },
+  "render_category": {
+   "text": "The page of one kind of publication.",
+   "code": "d7ad038b0888a637"
+  },
+  "render_glossary_index": {
+   "text": "The page of the controlled vocabulary.",
+   "code": "2407cc493743d6e2"
+  },
+  "render_ledger": {
+   "text": "The page of the capability register, with its counts.",
+   "code": "d2cce9f2f03e9eff"
+  },
+  "render_library": {
+   "text": "The library page: what is published, held, and registered without a draft.",
+   "code": "b65fe3ab97f711d7"
+  },
+  "render_roadmap": {
+   "text": "The page of the registered subjects, without any date.",
+   "code": "724adccf9934dc7e"
+  }
+ }
+}

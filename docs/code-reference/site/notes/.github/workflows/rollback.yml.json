@@ -1,0 +1,13 @@
+{
+ "file": ".github/workflows/rollback.yml",
+ "overview": {
+  "text": "The steps of a rollback, without a prior approval. The steps print messages today and change nothing on a server.",
+  "code": "a4147b7fc899734f"
+ },
+ "symbols": {
+  "rollback": {
+   "text": "Prints the scope, records the event in an issue and writes a summary.",
+   "code": "e58bef599ded3423"
+  }
+ }
+}
