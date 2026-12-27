@@ -10,6 +10,9 @@ it machine readable.
 Canonical host: **https://neoai.myneogroup.com**
 Founder thesis layer: **https://mickaelmosse.ai**
 
+Who this is for: researchers, reviewers, contributors, and developers who maintain the
+texts, the registers and the scripts.
+
 ## State of the platform
 
 NEO AI is an **Intelligence Operating System**: it orchestrates leading models,
@@ -32,7 +35,57 @@ Mixture-of-Agents, Adaptive Model Cascades, Semantic Compute Reuse, the Executio
 Fabric and its four execution zones, NEO Edge Compute, FOCUS / NORMAL / JARVIS,
 Intelligence Profiles, Human Gates, NEO Credits and the model sovereignty roadmap.
 
----
+## What this repository does and does not do
+
+This repository does **not** run NEO AI or LILI. It runs no service and processes no user
+data. It holds texts, machine-readable registers, and the Python scripts that check them
+and turn them into web pages for `neoai.myneogroup.com` and `mickaelmosse.ai`. The corpus
+version is in the file `VERSION`.
+
+From a change to a public page. The dotted arrow is a separate step that needs its own
+authorisation.
+
+```mermaid
+flowchart LR
+  Contrib["Contributor"] -->|"pull request"| Repo["neo-ai-research"]
+  Repo --> CI["GitHub Actions checks"]
+  Repo --> Scripts["Python scripts (scripts/)"]
+  Scripts --> Static["Discovery files (static/)"]
+  Scripts --> Pages["HTML pages (_site/)"]
+  Static -.-> Hosts["Public hosts"]
+  Pages -.-> Hosts
+```
+
+Read from: `Makefile`, `scripts/build_site.py`, `scripts/gen_seo.py`, `docs/04_DEPLOYMENT.md`.
+
+## Start in 5 minutes
+
+You need Git and Python 3 (CI uses Python 3.11). Run the first command from any folder and
+the others from the repository root.
+
+```bash
+git clone https://github.com/myneogroup-ai/neo-ai-research.git
+cd neo-ai-research
+make check
+```
+
+Expected result: `Repository conformance: PASS.` `make check` uses only the Python
+standard library.
+
+To build the pages and read them in a browser, install one package first:
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+python3 -m pip install markdown
+make preview
+```
+
+Expected result: a line starting with `build_site: preview` and ending with `OK`. Open
+`_site/index.html`.
+
+New here? Read [START_HERE.md](START_HERE.md): a guided first hour, a safe first change
+and a glossary.
 
 ## How to read this corpus
 
@@ -74,23 +127,49 @@ evidence-gated. No status has been verified by an independent third party.
 
 ## What is here
 
-```
-content/papers/            Research papers          R
-content/institutional/     Institutional papers     P
-content/technical-notes/   Technical notes          TN
-content/glossary/          Controlled vocabulary
-content/site/neoai/             neoai.myneogroup.com site content
-content/site/founder/           mickaelmosse.ai site content
-registers/                 Machine readable state: publications, capabilities, vocabulary
-schema/                    JSON-LD entity graph and templates
-scripts/                   Index, SEO and conformance generators
-static/                    robots.txt, llms.txt and generated discovery files
-docs/                      Workflows: branch, release, publication, deployment, rollback
-archive/                   Deployment packages and superseded build artefacts, kept unmodified
-```
+| Folder | Role |
+|---|---|
+| `content/papers/` | Research papers (`R`) |
+| `content/institutional/` | Institutional papers (`P`) |
+| `content/technical-notes/` | Technical notes (`TN`) |
+| `content/site/neoai/` | `neoai.myneogroup.com` site content (home, platform, research) |
+| `content/site/founder/` | `mickaelmosse.ai` site content (home, about, thesis, selections) |
+| `registers/` | Machine-readable state: `publications.json`, `capabilities.json`, `vocabulary.json`, and `_generated/` ([registers/README.md](registers/README.md)) |
+| `schema/` | JSON-LD entity graph and templates ([schema/README.md](schema/README.md)) |
+| `scripts/` | Index, SEO, site-render, claim-count, slug, and conformance scripts ([scripts/README.md](scripts/README.md)) |
+| `static/` | Authored `robots.*.txt` and generated sitemaps, Atom feeds, `llms.txt`, `capabilities.json` |
+| `docs/` | Architecture, API, development, deployment, and workflow documentation ([docs/README.md](docs/README.md)) |
+| `archive/` | Deployment packages and superseded build artefacts, kept unmodified ([archive/superseded/README.md](archive/superseded/README.md)) |
+| `.github/` | Workflows, issue/PR templates, `CODEOWNERS`, branch protection, labels |
 
-`make check` runs everything CI runs. `scripts/count_claims.py` produces the claim-class
-counts that front matter must state.
+Note: `content/glossary/` (controlled vocabulary) does not exist yet. What waits for it is
+in `docs/pending-import-backlog/glossary_PENDING_IMPORT.md`.
+
+`make check` runs the conformance self-test, conformance gate, index drift check, and
+SEO/discovery drift check. CI additionally runs full-history gitleaks, JSON parsing checks
+(`conformance.yml`), Semgrep OSS (`security-scan.yml`), external link and `/id/` route
+checks (`link-check.yml`), and the build workflow (`build.yml`), whose page-building steps are
+placeholders today.
+`scripts/count_claims.py` produces the claim-class counts that front matter must state.
+
+## Documentation index
+
+- [START_HERE.md](START_HERE.md) - onboarding guide, first hour, and safe first change
+- [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) - components, build flow, register model, trust boundaries
+- [docs/API.md](docs/API.md) - static routes, `/id/` resolver, external workflows (no runtime HTTP API)
+- [docs/DEVELOPMENT.md](docs/DEVELOPMENT.md) - install, environment variables, commands, testing, debugging
+- [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md) - deployment phases, health check, rollback, workflow status
+- [docs/00_INDEX.md](docs/00_INDEX.md) - full index of numbered workflow and policy documents (01 to 13)
+- [docs/07_CLASSIFICATION_POLICY.md](docs/07_CLASSIFICATION_POLICY.md) - what may be published and what must not
+- [scripts/README.md](scripts/README.md) - Python toolchain overview and tests
+- [registers/README.md](registers/README.md) - register files and regeneration workflow
+- [schema/README.md](schema/README.md) - structured data templates and validation rules
+- [CONTRIBUTING.md](CONTRIBUTING.md) - contribution rules, house style, and PR process
+- [CHANGELOG.md](CHANGELOG.md) - corpus-level release history
+- [SECURITY.md](SECURITY.md) - private disclosure channel and response targets
+- [SUPPORT.md](SUPPORT.md) - support and issue reporting
+- [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) - contributor conduct
+- [CITATION.cff](CITATION.cff) - machine-readable citation metadata
 
 ## What is deliberately not here
 
