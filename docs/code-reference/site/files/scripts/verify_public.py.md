@@ -632,33 +632,7 @@ Constant, private to the file. [Lines 483-510](../../../../../scripts/verify_pub
 
 Examples that each detector must catch or let pass.
 
-```python
-SELF_TEST = [
-    ("CLS-01", "digest 5bc3c1ceb24d1db8f01c28d4be7a2c53eb4b21dc62880c1bc2e0ce2add038000", None),
-    ("CLS-02", "set api_key to something", None),
-    ("CLS-03", "see /home/build/neo/corpus/", None),
-    ("CLS-04", "DO NOT PUBLISH this section", None),
-    ("CLS-13", "resolved from `data/identifiers.json` v1.5", None),
-    ("CLS-05", "carried forward from Stage 3",
-     "The Engineering Constitution is not published and no derivative of it is."),
-    ("CLS-06", "the objective function weights quality at 0.62",
-     "The objective function, its terms and its coefficients are withheld as TRADE SECRET."),
-    ("CLS-07", "escalates above a threshold of 0.85",
-     "No routing threshold is published. The threshold is withheld."),
-    ("CLS-08", "with p_d(t) = 0.85 in the worked example",
-     "The coefficients are withheld and no value is published."),
-    ("CLS-09", "a contract worth EUR 2.4m", None),
-    ("CLS-10", "the pilot client Meridian reported", None),
-    ("CLS-11", "sixteen topic partitions per stream",
-     "The partition count is withheld as CONFIDENTIAL."),
-    ("CLS-12", "https://github.com/myneogroup-ai/neo-ai-platform", None),
-    ("CMP-01", "NEO is smarter than GPT on this class of task",
-     "We do not publish any comparison and no claim that NEO outperforms GPT is made here."),
-    ("CMP-02", "Gemini is weaker at multi step retrieval",
-     "No claim that Claude is less capable is made or published anywhere in this corpus."),
-    ("CMP-03", "a state-of-the-art orchestration layer",
-// ... 4 more lines in the source
-```
+The examples are not copied here. One of them is the address of a private repository, which the link check of this repository would report as broken.
 
 - Seen used by: `self_test`.
 - Uses: `scripts/build_site.py page`, `scripts/build_site.py build`, `scripts/count_claims.py count`, `scripts/gen_seo.py build`.
